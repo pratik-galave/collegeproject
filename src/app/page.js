@@ -15,13 +15,13 @@ export default function HomePage() {
         {/* Hero Section */}
         <section className="relative overflow-hidden bg-[--color-surface] pt-24 pb-32">
           {/* Subtle gradient background */}
-          <div className="absolute inset-0 bg-gradient-to-br from-[--color-primary]/5 to-transparent pointer-events-none" />
+          <div className="absolute inset-0 bg-linear-to-br from-[--color-primary]/5 to-transparent pointer-events-none" />
           
           <div className="max-w-7xl mx-auto px-6 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
             <div className="lg:col-span-5 flex flex-col items-start gap-8">
               <h1 className="text-5xl lg:text-7xl font-bold tracking-tighter text-[--color-on-surface] leading-[1.1]">
                 Masterful <br />
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[--color-primary] to-[--color-primary-container]">Engineering</span>
+                <span className="text-transparent bg-clip-text bg-linear-to-r from-[--color-primary] to-[--color-primary-container]">Engineering</span>
               </h1>
               <p className="text-lg text-[--color-on-surface-variant] max-w-md leading-relaxed">
                 Experience the pinnacle of consumer technology. Elevate your workflow with precision-crafted tools built for the digital curator.
